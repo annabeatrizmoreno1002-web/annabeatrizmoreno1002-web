@@ -1,16 +1,30 @@
-## Hi there 👋
+# ✨ Oii, eu sou a Anna 👋
 
-<!--
-**annabeatrizmoreno1002-web/annabeatrizmoreno1002-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img align="right" height="150" src="https://media.tenor.com/2roX3uxz_68AAAAC/cat-space.gif"/>
 
-Here are some ideas to get you started:
+### 🌸 Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🎨 Gosto de desenhar
+* 📖 Amo escrever
+* 🎮 Curto jogos e músicas
+* ☕ Funcionando na base de chocolate
+* 😵 Meu humor muda a cada 5 minutos
+
+---
+
+## 💻 Atualmente aprendendo
+
+```js
+const anna = {
+  aprendendo: ["JavaScript", "HTML", "CSS"],
+  hobbies: ["desenhar", "escrever", "escutar música"],
+  humor: "completamente instável",
+  status: "tentando não quebrar o código"
+}
+
+
+🌙 Coisas que eu quero fazer
+
+📚 Terminar meu livro
+🎨 Continuar desenhando
+💻 Aprender mais programação sem enlouquecer
